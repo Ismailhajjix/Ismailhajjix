@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 224" width="1120" height="224" role="img" aria-label="Ismail Hajji — Web applications and infrastructure">
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".2"><stop stop-color="#0c1729"/><stop offset="1" stop-color="#103847"/></linearGradient>
+    <linearGradient id="sea"><stop stop-color="#62eed5" stop-opacity="0"/><stop offset=".46" stop-color="#62eed5"/><stop offset="1" stop-color="#83bdff"/></linearGradient>
+    <clipPath id="frame"><rect width="1120" height="224" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1120" height="224" fill="url(#sky)"/>
+    <circle cx="937" cy="80" r="39" fill="#ffd399"/>
+    <g fill="none" stroke="url(#sea)" stroke-width="1.4">
+      <path d="M470 160 C640 190 672 -80 815 68 S1025 86 1140 28"/>
+      <path d="M470 163 C640 187 672 -73 815 72 S1025 90 1140 34"/>
+      <path d="M470 166 C640 184 672 -66 815 76 S1025 94 1140 40"/>
+      <path d="M470 169 C640 181 672 -59 815 80 S1025 98 1140 46"/>
+      <path d="M470 172 C640 178 672 -52 815 84 S1025 102 1140 52"/>
+      <path d="M470 175 C640 175 672 -45 815 88 S1025 106 1140 58"/>
+      <path d="M470 178 C640 172 672 -38 815 92 S1025 110 1140 64"/>
+      <path d="M470 181 C640 169 672 -31 815 96 S1025 114 1140 70"/>
+      <path d="M470 184 C640 166 672 -24 815 100 S1025 118 1140 76"/>
+      <path d="M470 187 C640 163 672 -17 815 104 S1025 122 1140 82"/>
+      <path d="M470 190 C640 160 672 -10 815 108 S1025 126 1140 88"/>
+      <path d="M470 193 C640 157 672 -3 815 112 S1025 130 1140 94"/>
+      <path d="M470 196 C640 154 672 4 815 116 S1025 134 1140 100"/>
+      <path d="M470 199 C640 151 672 11 815 120 S1025 138 1140 106"/>
+      <path d="M470 202 C640 148 672 18 815 124 S1025 142 1140 112"/>
+      <path d="M470 205 C640 145 672 25 815 128 S1025 146 1140 118"/>
+      <path d="M470 208 C640 142 672 32 815 132 S1025 150 1140 124"/>
+      <path d="M470 211 C640 139 672 39 815 136 S1025 154 1140 130"/>
+      <path d="M470 214 C640 136 672 46 815 140 S1025 158 1140 136"/>
+      <path d="M470 217 C640 133 672 53 815 144 S1025 162 1140 142"/>
+      <path d="M470 220 C640 130 672 60 815 148 S1025 166 1140 148"/>
+      <path d="M470 223 C640 127 672 67 815 152 S1025 170 1140 154"/>
+      <path d="M470 226 C640 124 672 74 815 156 S1025 174 1140 160"/>
+      <path d="M470 229 C640 121 672 81 815 160 S1025 178 1140 166"/>
+      <path d="M470 232 C640 118 672 88 815 164 S1025 182 1140 172"/>
+      <path d="M470 235 C640 115 672 95 815 168 S1025 186 1140 178"/>
+      <path d="M470 238 C640 112 672 102 815 172 S1025 190 1140 184"/>
+      <path d="M470 241 C640 109 672 109 815 176 S1025 194 1140 190"/>
+      <path d="M470 244 C640 106 672 116 815 180 S1025 198 1140 196"/>
+      <path d="M470 247 C640 103 672 123 815 184 S1025 202 1140 202"/>
+      <path d="M470 250 C640 100 672 130 815 188 S1025 206 1140 208"/>
+      <path d="M470 253 C640 97 672 137 815 192 S1025 210 1140 214"/>
+      <path d="M470 256 C640 94 672 144 815 196 S1025 214 1140 220"/>
+      <path d="M470 259 C640 91 672 151 815 200 S1025 218 1140 226"/>
+    </g>
+    <text x="51" y="115" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="72" letter-spacing="-3" fill="#f6fafb">Ismail Hajji</text>
+    <text x="55" y="163" font-family="Arial,Helvetica,sans-serif" font-size="24" fill="#a6e8df">Web applications &amp; infrastructure</text>
+  </g>
+</svg>
